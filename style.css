@@ -1,0 +1,53 @@
+.header{
+    display: flex;
+    line-height: 10px;
+    align-items: center;
+   
+}
+
+.personal_info{
+    margin-left: 30px;
+    width: 100%;
+}
+.edu{
+   display: flex;
+}
+.contact{
+    display: flex;
+    justify-content: space-around;
+    
+}
+.skill{
+    display: flex;
+   justify-content: space-between;
+   margin: 0px 20px;
+   flex-wrap: wrap;
+}
+
+.edu{
+    display: flex;
+}
+.desp{
+    width: 55%;
+}
+.yrs{
+    width:40%
+}
+body{
+    margin: 0px 20px;
+
+
+    font-family: 'Poppins', sans-serif; /* Apply Poppins font */
+    font-size: 15px;
+    margin: 0px 0px 0px 10px;
+    background-color: #f9f9f9;
+    color: rgb(0, 0, 0);
+    
+}
+.abt{
+    margin-top: 2px;
+}
+.ref{
+    margin-top: 2px;
+    line-height: 5px;
+}
